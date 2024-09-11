@@ -1,5 +1,3 @@
-## Business Goal
-
 The primary business goal of the Fleet Management Web System is to empower companies with vehicle fleets to **optimize operational efficiency, reduce costs, and enhance vehicle and driver performance** through a centralized, user-friendly platform.
 
 By offering key functionalities such as:
