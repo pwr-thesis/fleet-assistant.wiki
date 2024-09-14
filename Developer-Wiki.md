@@ -15,7 +15,7 @@ This guide outlines the Git strategy and best practices for managing branches, c
             - `FE`: Frontend-related task.
             - `BE`: Backend-related task.
             - `DB`: Database-related task.
-            - `DevOps`: DevOps-related task.
+            - `DO`: DevOps-related task.
         - **Task Type**:
             - `feature`: For new features or user stories.
             - `bugfix`: For bug fixes.
