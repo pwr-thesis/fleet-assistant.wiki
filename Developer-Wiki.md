@@ -53,3 +53,17 @@ This guide outlines the Git strategy and best practices for managing branches, c
 - Always keep an eye on changes in the `develop` branch and rebase your branch as necessary to stay up to date.
 - Reviewers should test branches locally where applicable.
 - Always check your code quality with such tools as **sonar**, **prettier**.
+
+## Setting Up the Local Environment
+1. Run docker-compose.yml:
+![image](https://github.com/user-attachments/assets/1a9a9ead-402b-4a8d-91d6-f13d6b34f525)
+2. Check if containers started successfully:
+![image](https://github.com/user-attachments/assets/4341ba58-7f3b-421e-aa93-f62025617add)
+3. Enter `http://localhost:5050/browser/`
+4. Login with `admin`
+5. Press `Add New Server`
+6. Enter any Name under General tab:
+![image](https://github.com/user-attachments/assets/eedbf3e4-43e5-41ca-b46f-2c59f1570e88)
+7.Configure Connection tab:
+![image](https://github.com/user-attachments/assets/583d8e87-2c57-49c9-a37a-dd3d7b0da9b3)
+8. Press save, now you have access to db.
