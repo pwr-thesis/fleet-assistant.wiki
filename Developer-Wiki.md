@@ -55,6 +55,7 @@ This guide outlines the Git strategy and best practices for managing branches, c
 - Always check your code quality with such tools as **sonar**, **prettier**.
 
 ## Setting Up the Local Environment
+### DB config
 1. Run docker-compose.yml:
 ![image](https://github.com/user-attachments/assets/1a9a9ead-402b-4a8d-91d6-f13d6b34f525)
 2. Check if containers started successfully:
@@ -67,3 +68,6 @@ This guide outlines the Git strategy and best practices for managing branches, c
 7. Configure Connection tab:
 ![image](https://github.com/user-attachments/assets/583d8e87-2c57-49c9-a37a-dd3d7b0da9b3)
 8. Press save, now you have access to db.
+## Application Config
+1. Press this button to start the app:
+![image](https://github.com/user-attachments/assets/6e203a9d-b9e5-4fd2-b43b-a982113ebbe2)
