@@ -64,6 +64,6 @@ This guide outlines the Git strategy and best practices for managing branches, c
 5. Press `Add New Server`
 6. Enter any Name under General tab:
 ![image](https://github.com/user-attachments/assets/eedbf3e4-43e5-41ca-b46f-2c59f1570e88)
-7.Configure Connection tab:
+7. Configure Connection tab:
 ![image](https://github.com/user-attachments/assets/583d8e87-2c57-49c9-a37a-dd3d7b0da9b3)
 8. Press save, now you have access to db.
