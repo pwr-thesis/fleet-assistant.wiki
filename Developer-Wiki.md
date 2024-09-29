@@ -58,16 +58,54 @@ This guide outlines the Git strategy and best practices for managing branches, c
 ### DB config
 1. Run docker-compose.yml:
 ![image](https://github.com/user-attachments/assets/1a9a9ead-402b-4a8d-91d6-f13d6b34f525)
+
 2. Check if containers started successfully:
 ![image](https://github.com/user-attachments/assets/4341ba58-7f3b-421e-aa93-f62025617add)
+
 3. Enter `http://localhost:5050/browser/`
 4. Login with `admin`
 5. Press `Add New Server`
 6. Enter any Name under General tab:
 ![image](https://github.com/user-attachments/assets/eedbf3e4-43e5-41ca-b46f-2c59f1570e88)
+
 7. Configure Connection tab:
 ![image](https://github.com/user-attachments/assets/583d8e87-2c57-49c9-a37a-dd3d7b0da9b3)
+
 8. Press save, now you have access to db.
 ## Application Config
-1. Press this button to start the app:
+1. Press this button to start the backend app:
 ![image](https://github.com/user-attachments/assets/6e203a9d-b9e5-4fd2-b43b-a982113ebbe2)
+
+2. Navigate to the frontend app project in terminal:
+```
+cd frontend
+```
+![img](https://github.com/user-attachments/assets/89798cf3-a9da-4ced-aa35-338d01746c44)
+
+3. If you are running frontend app for the first time, you need to install dependencies:
+```
+npm install
+```
+4. Start Angular app:
+```
+ng serve
+```
+or, if you do not have angular installed:
+```
+npm run start
+```
+5. Open the app. Navigate to the following address:
+```
+http://localhost:4200/
+``` 
+![img](https://github.com/user-attachments/assets/896d7782-ab9b-4c95-a41c-b24f74701496)
+
+6. Before each commit run following command (formats code styling):
+```
+npm run prettier
+```
+Also run follwoing command:
+```
+npm run lint
+```
+This will show all your code errors. Frontend pipeline may fail because of them.
