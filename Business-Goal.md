@@ -5,13 +5,12 @@ By offering key functionalities such as:
 - **Real-time fleet tracking**
 - **Vehicle health monitoring**
 - **Automated maintenance scheduling**
-- **Route Optimization**
 
 The system helps minimize downtime, improve safety, and streamline overall fleet management processes.
 
 ### Key Benefits:
 
-1. **Operational Efficiency**: Ensure smooth and real-time tracking of vehicles, which optimizes routes, minimizes fuel consumption, and improves decision-making.
+1. **Operational Efficiency**: Ensure smooth and real-time tracking of vehicles, which improves decision-making.
 2. **Cost Reduction**: Lower repair and maintenance costs by providing proactive vehicle health monitoring and timely maintenance alerts.
 3. **Performance Enhancement**: Boost vehicle utilization and monitor driver behavior, ensuring better productivity and safety.
 4. **Data-Driven Insights**: Leverage detailed reporting and analytics to improve fleet performance and identify cost-saving opportunities.
