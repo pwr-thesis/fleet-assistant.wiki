@@ -23,9 +23,9 @@
 
 ## 4. Locations
 
-| Car Name | Location |
-|----------|----------|
-| Car A    | Zygmunta Wróblewskiego |
-| Car B    | Wybrzeże Ludwika Pasteura |
-| Car C    | Aleja Ludomira Różyckiego |
-| Car D    | Zygmunta Wróblewskiego |
+| Car Name | Location | Longitude | Latitude |
+|----------|----------|-----------|----------|
+| Car A    | Zygmunta Wróblewskiego | 17.085214 | 51.104287 |
+| Car B    | Wybrzeże Ludwika Pasteura | 17.070022 | 51.112532 |
+| Car C    | Aleja Ludomira Różyckiego | 17.087017 | 51.117273 |
+| Car D    | Zygmunta Wróblewskiego | 17.085214 | 51.104287 |
