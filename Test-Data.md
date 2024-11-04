@@ -20,3 +20,12 @@
 | Car B | 1HGCM82633A654321 | XYZ789      | USA          | 2024-10-20     | 2024-06-10            | 2025-06-10           | 2010-02-15      | driver2@driver.com |
 | Car C | 1HGCM82633A987654 | LMN456      | USA          | 2024-10-20     | 2024-07-05            | 2025-07-05           | 2010-03-20      | N/A                | 
 | Car D | 1HGCM82633A246813 | QRS258      | USA          | 2024-10-20     | 2024-08-20            | 2025-08-20           | 2012-11-30      | N/A                | 
+
+## 4. Locations
+
+| Car Name | Location |
+|----------|----------|
+| Car A    | Zygmunta Wróblewskiego |
+| Car B    | Wybrzeże Ludwika Pasteura |
+| Car C    | Aleja Ludomira Różyckiego |
+| Car D    | Zygmunta Wróblewskiego |
